@@ -1,1 +1,1 @@
-This is my footer
+To see more of my projects please goto [https://github.com/zang206] and my organization page at [https://github.com/ProckNation].
